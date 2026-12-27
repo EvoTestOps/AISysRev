@@ -81,7 +81,7 @@ services:
     deploy:
       resources:
         limits: { cpus: "0.25", memory: 128m }
-    image: adminer:5.5.1@sha256:4612622919c7026538bb4cc87a10254f96d5a8c254dfcc4d8896064af06c5517
+    image: adminer:5.5.1@sha256:966e045e8896fc7046946c954a049e1da58debca1ccef4ac664d55a1f30fd062
     restart: always
     ports:
       - 127.0.0.1:${ADMINER_PORT:-8080}:8080
@@ -90,7 +90,7 @@ services:
         condition: service_healthy
 
   redis:
-    image: redis:8.12.1-alpine@sha256:87c61606a75b9881ae72965b6c1e3a6d676294877cad108035812c34b06b7434
+    image: redis:8.12.2-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
     container_name: redis_prod
     deploy:
       resources:
